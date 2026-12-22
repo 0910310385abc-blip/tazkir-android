@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">تذكير</string>
+    <string name="notification_channel_name">تذكيرات المهام</string>
+    <string name="notification_channel_description">إشعارات تنبيه بمواعيد المهام اليومية</string>
+</resources>
